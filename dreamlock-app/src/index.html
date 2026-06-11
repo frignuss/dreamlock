@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamLock - AI-Powered Dream Analysis</title>
+    <meta name="description" content="Discover the hidden meanings of your dreams with DreamLock's advanced AI technology.">
+    
+    <!-- Capacitor CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    
+    <!-- Bootstrap CSS -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Capacitor -->
+    <script type="module" src="https://unpkg.com/@capacitor/core@latest/dist/capacitor.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div class="container-fluid">
+            <div class="row min-vh-100">
+                <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="text-center">
+                        <h1 class="display-4 mb-4">DreamLock</h1>
+                        <p class="lead mb-4">AI-Powered Dream Analysis & Subconscious Insights</p>
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p class="mt-3">Loading your dream journey...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/capacitor-notifications.js"></script>
+    
+    <script>
+        // Initialize Capacitor when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if we're running in Capacitor
+            if (window.Capacitor) {
+                console.log('Running in Capacitor environment');
+                // Initialize any Capacitor-specific functionality here
+            } else {
+                console.log('Running in web browser');
+                // Redirect to PHP version if not in Capacitor
+                window.location.href = 'index.php';
+            }
+        });
+    </script>
+</body>
+</html>

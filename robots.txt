@@ -1,0 +1,52 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.dreamlockapp.com/sitemap.xml
+
+# Disallow sensitive directories
+Disallow: /admin.php
+Disallow: /config.php
+Disallow: /debug*.php
+Disallow: /test_*.php
+Disallow: /deneme.php
+Disallow: /var/
+Disallow: /includes/
+Disallow: /uploads/
+Disallow: /*.sql
+Disallow: /*.env
+Disallow: /*.log
+
+# Allow important pages
+Allow: /login.php
+Allow: /register.php
+Allow: /dream.php
+Allow: /sleep_analysis.php
+Allow: /dream-sharing.php
+Allow: /subconscious.php
+Allow: /premium.php
+Allow: /terms.php
+Allow: /forgot_password.php
+Allow: /reset_password.php
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
+# Specific bot instructions
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+

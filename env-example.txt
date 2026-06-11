@@ -1,0 +1,65 @@
+# DreamLock Environment Configuration
+# Copy this file to .env and fill in your actual values
+
+# Environment Setting
+ENVIRONMENT=production
+
+# Database Configuration
+DB_HOST=localhost
+DB_NAME=dreamlock
+DB_USER=root
+DB_PASS=
+
+
+OPENROUTER_API_KEY=
+OPENROUTER_MODEL=deepseek/deepseek-chat-v3-0324
+
+# SEO & Analytics Configuration
+GOOGLE_ANALYTICS_ID=G-XXXXXXXXXX
+GOOGLE_SEARCH_CONSOLE_VERIFICATION=your_google_search_console_verification_code_here
+BING_WEBMASTER_VERIFICATION=your_bing_webmaster_verification_code_here
+YANDEX_WEBMASTER_VERIFICATION=your_yandex_webmaster_verification_code_here
+
+# Social Media Configuration
+FACEBOOK_APP_ID=your_facebook_app_id_here
+TWITTER_SITE=@dreamlock
+LINKEDIN_COMPANY_ID=your_linkedin_company_id_here
+
+# Site Configuration
+SITE_URL=https://www.seninsiten.com
+SITE_NAME=DreamLock
+SITE_EMAIL=dreamlocktr@gmail.com
+SITE_PHONE=+90-XXX-XXX-XXXX
+
+# Security Configuration
+CSRF_SECRET=
+SESSION_SECRET=your_session_secret_key_here
+
+# Email Configuration (for password reset, etc.)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USERNAME=dreamlocktr@gmail.com
+SMTP_PASSWORD=
+SMTP_ENCRYPTION=tls
+
+# Payment Configuration (FastSpring)
+FASTSPRING_STORE_ID=your_fastspring_store_id_here
+FASTSPRING_API_KEY=
+FASTSPRING_WEBHOOK_SECRET=
+
+# Rate Limiting Configuration
+RATE_LIMIT_MAX_ATTEMPTS=5
+RATE_LIMIT_TIME_WINDOW=300
+
+# File Upload Configuration
+MAX_FILE_SIZE=5242880
+ALLOWED_FILE_TYPES=jpg,jpeg,png,gif
+
+# Cache Configuration
+CACHE_ENABLED=true
+CACHE_TTL=3600
+
+# Logging Configuration
+LOG_LEVEL=info
+LOG_FILE=/var/log/dreamlock/error.log
+

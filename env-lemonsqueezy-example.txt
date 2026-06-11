@@ -1,0 +1,64 @@
+# LemonSqueezy Konfigürasyon Örneği
+# Bu dosyayı .env dosyanıza ekleyin
+
+# ===========================================
+# LEMONSQUEEZY ÖDEME SİSTEMİ
+# ===========================================
+
+# LemonSqueezy API Key (Dashboard > Settings > API Keys)
+LEMONSQUEEZY_API_KEY=
+
+# Store ID (Dashboard > Settings > Store Details)
+LEMONSQUEEZY_STORE_ID=12345
+
+# Webhook Secret (Dashboard > Settings > Webhooks)
+LEMONSQUEEZY_WEBHOOK_SECRET=
+
+# Ürün Varyant ID'leri (Dashboard > Products > Your Product > Variants)
+LEMONSQUEEZY_MONTHLY_VARIANT_ID=123456
+LEMONSQUEEZY_YEARLY_VARIANT_ID=123457
+
+# ===========================================
+# KURULUM TALİMATLARI
+# ===========================================
+
+# 1. LemonSqueezy hesabınızda:
+#    - Yeni bir store oluşturun
+#    - "DreamLock Premium" adında bir ürün oluşturun
+#    - İki varyant ekleyin: Monthly ($9.99) ve Yearly ($99.99)
+#    - API key oluşturun (gerekli izinler: subscriptions, orders, customers)
+#    - Webhook oluşturun: https://yourdomain.com/lemonsqueezy-webhook.php
+
+# 2. Veritabanında:
+#    - create_lemonsqueezy_tables.sql dosyasını çalıştırın
+
+# 3. Test:
+#    - test_lemonsqueezy.php dosyasını ziyaret edin
+#    - Tüm konfigürasyonların doğru olduğunu kontrol edin
+
+# 4. Webhook Events (LemonSqueezy Dashboard'da seçin):
+#    - order_created
+#    - order_refunded  
+#    - subscription_created
+#    - subscription_updated
+#    - subscription_expired
+#    - subscription_cancelled
+
+# ===========================================
+# GÜVENLİK NOTLARI
+# ===========================================
+
+# - API key'leri asla kod içinde hardcode etmeyin
+# - Webhook secret'ı güçlü bir şifre olarak belirleyin
+# - HTTPS kullanın (webhook için zorunlu)
+# - Production'da rate limiting uygulayın
+
+# ===========================================
+# TEST ETME
+# ===========================================
+
+# Development ortamında test etmek için:
+# 1. ngrok veya benzeri bir tunnel servisi kullanın
+# 2. Webhook URL'ini tunnel URL'inize yönlendirin
+# 3. Test ödemeleri yapın
+# 4. admin-lemonsqueezy.php'den webhook loglarını kontrol edin
